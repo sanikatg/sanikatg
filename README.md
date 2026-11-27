@@ -10,8 +10,9 @@
 - Exploring FullStack Development.
 - Interested in Hackathons and Open Source.
 
-### 🛠️ Languages & Tools
-C | C++ | Java | Python | JavaScript | HTML | CSS | React | Node.js | MongoDB | Flask | Git | GitHub | VS Code
+### 💻 Tech Stack and Tools
+
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,nodejs,react,mongodb,flask,git,github,vscode)](https://skillicons.dev)
 
 ### 📊 GitHub Stats
 
