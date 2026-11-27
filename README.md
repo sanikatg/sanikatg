@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey there! 👋 I'm Sanika
 
-<!--
-**sanikatg/sanikatg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student  
+💻 Aspiring Software Developer  
+🌱 Learning DSA, Development & Exploring New Technologies.
 
-Here are some ideas to get you started:
+### 👩‍💻 About Me
+- Interested in Software Development and Problem Solving.
+- Practising DSA on LeetCode.
+- Exploring FullStack Development.
+- Interested in Hackathons and Open Source.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages & Tools
+C | C++ | Java | Python | JavaScript | HTML | CSS | React | Node.js | MongoDB | Flask | Git | GitHub | VS Code
+
+### 📊 GitHub Stats
+
+### 🔗 Connect With Me
+- GitHub: sanikatg
+- LinkedIn: https://www.linkedin.com/in/tg-sanika-ab5984362
+
+---
+⭐ Thanks for visiting my profile!
